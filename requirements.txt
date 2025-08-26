@@ -1,1 +1,7 @@
 streamlit
+yfinance
+ccxt
+requests
+plotly
+streamlit-lottie
+scipy
